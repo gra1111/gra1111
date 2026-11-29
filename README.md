@@ -3,7 +3,7 @@
 Mathematical Engineering & AI student at ICAI – Universidad Pontificia Comillas, Madrid.
 
 Mainly into robotics and computer vision, and also interested in NLP, deep learning and
-reinforcement learning.
+reinforcement learning. Currently researching autonomous flight for fixed-wing drones.
 
 <a href="https://www.linkedin.com/in/gruizdeazua"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:guillermo.rasi11@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -55,6 +55,7 @@ Turns a vendor's PDF drawing into a draft 3D model in under 30 seconds, instead 
 <td><b>Robotics &amp; optimisation</b></td>
 <td>
 <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2">
+<img src="https://img.shields.io/badge/Isaac_Lab-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="Isaac Lab">
 <img src="https://img.shields.io/badge/Gurobi-EE3524?style=for-the-badge&logo=gurobi&logoColor=white" alt="Gurobi">
 </td>
 </tr>
