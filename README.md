@@ -2,9 +2,8 @@
 
 Mathematical Engineering & AI student at ICAI – Universidad Pontificia Comillas, Madrid.
 
-I like machine learning that leaves the notebook: models running on a drone, a robot or a live
-data stream. Lately I have been working on NLP with transformers, localization and planning in
-ROS 2, and real-time data pipelines.
+Mainly into robotics and computer vision, and also interested in NLP, deep learning and
+reinforcement learning.
 
 <a href="https://www.linkedin.com/in/gruizdeazua"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:guillermo.rasi11@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -53,6 +52,24 @@ Turns a vendor's PDF drawing into a draft 3D model in under 30 seconds, instead 
 
 <table>
 <tr>
+<td><b>Robotics &amp; optimisation</b></td>
+<td>
+<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2">
+<img src="https://img.shields.io/badge/Gurobi-EE3524?style=for-the-badge&logo=gurobi&logoColor=white" alt="Gurobi">
+</td>
+</tr>
+<tr>
+<td><b>AI &amp; ML</b></td>
+<td>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+</td>
+</tr>
+<tr>
 <td><b>Cloud &amp; data</b></td>
 <td>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
@@ -71,24 +88,6 @@ Turns a vendor's PDF drawing into a draft 3D model in under 30 seconds, instead 
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
 <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j">
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-</td>
-</tr>
-<tr>
-<td><b>AI &amp; ML</b></td>
-<td>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-</td>
-</tr>
-<tr>
-<td><b>Robotics &amp; optimisation</b></td>
-<td>
-<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2">
-<img src="https://img.shields.io/badge/Gurobi-EE3524?style=for-the-badge&logo=gurobi&logoColor=white" alt="Gurobi">
 </td>
 </tr>
 <tr>
