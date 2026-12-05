@@ -15,7 +15,7 @@ reinforcement learning. Currently researching autonomous flight for fixed-wing d
 <td width="230"><b><a href="https://github.com/Hackatoneros/BackTogether">BackTogether</a></b><br><sub>🏆 Track winner, Leukerbad Robotics Hackathon 2026</sub></td>
 <td>
 A drone finds a lost child by face and guides a ROS robot to them, which stays with the child and video-calls the parents. We reverse-engineered the drone, which has no public SDK.<br>
-<code>Python</code> <code>ROS</code> <code>OpenCV</code> <code>SLAM</code> · <a href="https://www.youtube.com/watch?v=EdFg0o63MuE">▶ Video</a>
+<code>Python</code> <code>ROS</code> <code>OpenCV</code> <code>SLAM</code> · <a href="https://www.youtube.com/watch?v=EdFg0o63MuE">▶ Video</a> · <a href="https://hackatoneros.github.io/BackTogether/">Web</a>
 </td>
 </tr>
 <tr>
