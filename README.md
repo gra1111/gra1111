@@ -31,5 +31,6 @@ Streams live DOGEUSD prices through Kafka and Spark, with a batch pipeline on AW
 
 ### Contact
 
+[![Website](https://img.shields.io/badge/Website-2f6690?style=for-the-badge)](https://gra1111.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2f6690?style=for-the-badge)](https://www.linkedin.com/in/gruizdeazua)
 [![Email](https://img.shields.io/badge/Email-2f6690?style=for-the-badge)](mailto:guillermo.rasi11@gmail.com)
