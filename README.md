@@ -5,6 +5,8 @@
 
 I study Mathematical Engineering & AI at ICAI – Universidad Pontificia Comillas, in Madrid. I'm currently researching autonomous flight for fixed-wing drones. Most of my work is in robotics and computer vision, and I'm also interested in NLP, deep learning and reinforcement learning.
 
+Interested in knowing me better? &nbsp;<a href="https://gra1111.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="18" align="absmiddle" alt="Website"></picture></a>
+
 ### Projects
 
 **[BackTogether](https://github.com/Hackatoneros/BackTogether)** · 🏆 **Track winner, Leukerbad Robotics Hackathon 2026**<br>
@@ -31,6 +33,6 @@ Streams live DOGEUSD prices through Kafka and Spark, with a batch pipeline on AW
 
 ### Contact
 
-[![Website](https://img.shields.io/badge/Website-2f6690?style=for-the-badge)](https://gra1111.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2f6690?style=for-the-badge)](https://www.linkedin.com/in/gruizdeazua)
-[![Email](https://img.shields.io/badge/Email-2f6690?style=for-the-badge)](mailto:guillermo.rasi11@gmail.com)
+<a href="https://gra1111.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="18" align="absmiddle" alt="Website"></picture></a> &nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/gruizdeazua"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="18" align="absmiddle" alt="LinkedIn"></picture></a> &nbsp;&nbsp;&nbsp;
+<a href="mailto:guillermo.rasi11@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="18" align="absmiddle" alt="Email"></picture></a>
